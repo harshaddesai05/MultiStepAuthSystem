@@ -1,0 +1,278 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  min-height: 100vh;
+  background: #f4f7fc;
+  font-family: Arial, sans-serif;
+  color: #172554;
+}
+
+.navbar {
+  height: 80px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: 800;
+  color: #173b75;
+}
+
+.logo span {
+  color: #2563eb;
+}
+
+.nav-login {
+  text-decoration: none;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.hero {
+  min-height: calc(100vh - 140px);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 40px;
+  padding: 70px 8%;
+  flex-wrap: wrap;
+}
+
+.hero-content {
+  max-width: 550px;
+}
+
+.tag {
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  margin: 22px 0;
+}
+
+.hero-content h1 span {
+  color: #2563eb;
+}
+
+.hero-content p {
+  color: #64748b;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 32px;
+  flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 15px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-primary {
+  background: #2563eb;
+  color: white;
+}
+
+.btn-secondary {
+  border: 1px solid #2563eb;
+  color: #2563eb;
+}
+
+.hero-card {
+  width: 350px;
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 15px 45px rgba(0,0,0,0.09);
+}
+
+.card-icon {
+  width: 65px;
+  height: 65px;
+  border-radius: 15px;
+  background: #2563eb;
+  color: white;
+  display: grid;
+  place-items: center;
+  font-size: 35px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hero-card h2 {
+  font-size: 23px;
+}
+
+.hero-card p {
+  color: #64748b;
+  margin-top: 8px;
+}
+
+.hero-card hr {
+  margin: 22px 0;
+  border: 0;
+  border-top: 1px solid #e2e8f0;
+}
+
+.feature {
+  margin: 17px 0;
+  color: #475569;
+  font-size: 14px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #64748b;
+  background: white;
+}
+
+@media (max-width: 600px) {
+  .hero-content h1 {
+    font-size: 35px;
+  }
+
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .hero {
+    padding: 45px 6%;
+  }
+
+  .hero-card {
+    width: 100%;
+  }
+}
+
+/* ===== Professional Company Card ===== */
+
+.company-heading {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.company-heading .card-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #2563eb, #60a5fa);
+  color: white;
+  font-size: 32px;
+  font-weight: 800;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+}
+
+.company-heading h2 {
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin: 0;
+  color: #1e3a8a;
+}
+
+.company-heading p {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-top: 5px;
+  color: #64748b;
+}
+
+.card-title {
+  font-size: 23px;
+  font-weight: 750;
+  line-height: 1.4;
+  text-align: center;
+  color: #172554;
+  margin: 20px 0 10px;
+}
+
+.card-description {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #64748b;
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.card-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+  margin-top: 15px;
+}
+
+.card-feature {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 10px;
+  border-radius: 12px;
+  background: #f1f5f9;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.card-feature svg {
+  flex-shrink: 0;
+  color: #2563eb;
+}
+
+.card-feature:hover {
+  background: #dbeafe;
+  transform: translateY(-3px);
+}
+
+.card-footer {
+  text-align: center;
+  font-size: 12px;
+  color: #64748b;
+  margin-top: 22px;
+  margin-bottom: 0;
+  font-weight: 500;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+  .card-features {
+    grid-template-columns: 1fr;
+  }
+
+  .card-title {
+    font-size: 20px;
+  }
+
+  .company-heading h2 {
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,67 @@
+
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum Gender {
+  MALE
+  FEMALE
+  OTHER
+}
+
+enum UserStatus {
+  PENDING
+  ACTIVE
+  BLOCKED
+}
+
+model User {
+  id           String     @id @default(uuid())
+  fullName     String
+  email        String     @unique
+  mobile       String
+  dateOfBirth  DateTime
+  gender       Gender
+  password     String
+  status       UserStatus @default(PENDING)
+  bio          String?
+  isVerified   Boolean    @default(false)
+
+  documents    Document[]
+  otps         Otp[]
+
+  createdAt    DateTime   @default(now())
+  updatedAt    DateTime   @updatedAt
+}
+
+model Document {
+  id           String   @id @default(uuid())
+  userId       String
+  documentType String
+  fileName     String
+  filePath     String
+  mimeType     String
+  fileSize     Int
+
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  createdAt    DateTime @default(now())
+}
+
+model Otp {
+  id           String   @id @default(uuid())
+  userId       String
+  otp          String
+  expiresAt    DateTime
+  attempts     Int      @default(0)
+  isUsed       Boolean  @default(false)
+
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  createdAt    DateTime @default(now())
+}
